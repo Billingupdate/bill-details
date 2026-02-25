@@ -1,15 +1,9 @@
-Help Line: +1 (805)263-9161
+Help Line: +1 (805)263-9161​
 
-Dear Customer,
+Greetings, Client
 
-The $348.37 USD payment for the Geek Squad Plan has been made. If you believe this transaction was refused, you should contact support by February 25, 2026. After this date, the payment cannot be refunded.​
+After your 448.37 USD payment was received, your Geek Squad subscription was activated. Invoice number: INV-SD9-SFD-DG59. All of your account's functions are now available to you.
 
-Product Details
-Product: Geek Squad
-Invoice No: #INV-SD9-SFD-DG59
-Current Plan: 1-Year Subscription
+Please get in touch with our support staff right once if you did not authorise this transaction. Thank you. +1 (805)263-9161​
 
-If you did not authorise this transaction, please contact our support team immediately. +1 (805)263-9161​
-
-Thanks,
-Billing Dept
+Thanks.​
