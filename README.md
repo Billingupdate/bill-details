@@ -12,4 +12,4 @@ Current Plan: 1-Year Subscription
 If you did not authorise this transaction, please contact our support team immediately. +1 (805)263-9161​
 
 Thanks,
-Billing Dept.
+Billing Dept
